@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Childhood Candies and Snacks</title>
+<link rel="stylesheet" href="shaniri_style.css">
+</head>
+
+<body>
+
+<h1>🍬 My Favorite Childhood Candies and Snacks</h1>
+
+<p class="intro">
+This webpage showcases some of the candies and snacks I enjoyed during my childhood.
+</p>
+
+<!-- CANDY SECTION -->
+
+<h2 class="section-title">Candies</h2>
+
+<p class="section-text">
+Below are some of the candies I enjoyed when I was younger. These sweets were colorful, tasty, and fun to eat.
+</p>
+
+<div class="container">
+
+<div class="card">
+<h3>Swirl Lollipop</h3>
+<img src="Swirl Lolipop.jpg">
+<p>A colorful, fruity hard candy on a stick, popular at fairs and markets.</p>
+
+<ul>
+<li>Sugar</li>
+<li>Food coloring</li>
+<li>Flavoring</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Vagabundo</h3>
+<img src="Vagabundo.jpg">
+<p>Cherry lollipop with chili powder, sweet and spicy.</p>
+
+<ul>
+<li>chili powder</li>
+<li>Sugar</li>
+<li>Flavoriing</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Slaps Lolipop</h3>
+<img src="Slaps.jpg">
+<p>A unique flat, flexible lollipop that can be folded or shaped before eating; comes in tangy fruit flavors.</p>
+
+<ul>
+<li>Sugar</li>
+<li>citric acid</li>
+<li>flavoring</li>
+<li>food coloring</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Chipileta</h3>
+<img src="Chipileta.jpg">
+<p>A lollipop coated with chili powder and paired with tangy flavored powder for dipping; sweet, sour, and spicy.</p>
+
+<ul>
+<li>Sugar</li>
+<li>chili powder</li>
+<li>citric acid</li>
+<li>flavoring</li>
+</ul>
+</div>
+
+</div>
+
+
+
+
+<!-- SNACK SECTION -->
+
+<h2 class="section-title">Snacks</h2>
+
+<p class="section-text">
+Below are some of the snacks I used to enjoy during my childhood. Some were store snacks while others were homemade treats.
+</p>
+
+<div class="container">
+
+<div class="card">
+<h3>Pringles</h3>
+<img src="Pringles.jpg">
+<p> Potato crisps sold in cans, available in flavors like Original, Sour Cream & Onion, and Paprika.</p>
+
+<ul>
+<li>Crackers</li>
+<li>Cheese filling</li>
+</ul>
+</div>
+
+<div class="container">
+
+<div class="card">
+<h3>Submarinos</h3>
+<img src="Submarinos.jpg">
+<p>Mexican sponge cakes filled with flavored cream, similar to Twinkies.</p>
+
+<ul>
+<li>Crackers</li>
+<li>Cheese filling</li>
+</ul>
+</div>
+
+<div class="card">
+  <h3>Buñuelos</h3>
+  <img src="Bunelos.jpg">
+  <p>A traditional fried dough snack, crisp and sprinkled with sugar or cinnamon sugar.</p>
+
+  <h4>Ingredients</h4>
+  <ul>
+    <li>2 cups all-purpose flour</li>
+    <li>1 tsp baking powder</li>
+    <li>1/2 cup water</li>
+    <li>Oil for frying</li>
+    <li>Sugar or cinnamon sugar for coating</li>
+  </ul>
+
+  <h4>Preparation</h4>
+  <ol>
+    <li>Mix flour and baking powder in a bowl.</li>
+    <li>Add water gradually to make a smooth dough.</li>
+    <li>Heat oil in a pan.</li>
+    <li>Shape dough into small balls or disks and fry until golden brown.</li>
+    <li>Drain on paper towels and sprinkle with sugar or cinnamon sugar.</li>
+  </ol>
+</div>
+
+<div class="card">
+  <h3>Merengue</h3>
+  <img src="Meringue.jpg">
+  <p>A sweet dessert made from egg whites and sugar.</p>
+
+  <h4>Ingredients</h4>
+  <ul>
+    <li>3 egg whites</li>
+    <li>3/4 cup sugar</li>
+    <li>1/2 tsp vanilla extract (optional)</li>
+  </ul>
+
+  <h4>Preparation</h4>
+  <ol>
+    <li>Preheat oven to 90°C (200°F).</li>
+    <li>Beat egg whites until soft peaks form.</li>
+    <li>Gradually add sugar while continuing to beat until stiff peaks form.</li>
+    <li>Add vanilla extract and mix gently.</li>
+    <li>Pipe or spoon onto baking sheet lined with parchment paper.</li>
+    <li>Bake for 1.5 to 2 hours until dry and crisp.</li>
+  </ol>
+</div>
+
+</div>
+
+
+<!-- TABLE -->
+
+<h2 class="section-title">Favorite Snack Ratings</h2>
+
+<table>
+
+<tr>
+<th>Snack/Candy</th>
+<th>Rating</th>
+<th>Why I Rated It</th>
+</tr>
+
+<tr>
+<td>Swirl Lollipop</td>
+<td>10/10</td>
+<td>I like the bright colors and fruity flavor.</td>
+</tr>
+
+<tr>
+<td>Vagabundo</td>
+<td>9/10</td>
+<td>The sweet and spicy chili flavor makes it very unique.</td>
+</tr>
+
+<tr>
+<td>Slaps Lollipop</td>
+<td>8/10</td>
+<td>It is fun because you can fold it.</td>
+</tr>
+
+<tr>
+<td>Chipileta</td>
+<td>8/10</td>
+<td>I like the mix of sweet, sour, and spicy.</td>
+</tr>
+
+<tr>
+<td>Pringles</td>
+<td>10/10</td>
+<td>They are crunchy and come in many delicious flavors.</td>
+</tr>
+
+<tr>
+<td>Submarinos</td>
+<td>9/10</td>
+<td>The cream filling makes them very tasty.</td>
+</tr>
+
+
+<tr>
+<td>Buñuelos</td>
+<td>10/10</td>
+<td>I love the crispy texture and the sugar on top.</td>
+</tr>
+
+<tr>
+<td>Merengue</td>
+<td>10/10</td>
+<td>They are sweet, light, and melt in your mouth.</td>
+</tr>
+
+</table>
+
+</body>
+</html>

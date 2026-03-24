@@ -1,0 +1,110 @@
+body{
+font-family:Georgia, 'Times New Roman', Times, serif;
+font-size: 18px;
+background:linear-gradient(#fff7f0, #fdf0f7);
+margin:40px;
+}
+
+h1{
+font-family:Arial, Helvetica, sans-serif;
+text-align:center;
+font-size:40px;
+color:rgba(207, 42, 105, 0.897);
+}
+
+.intro{
+font-family:Georgia, 'Times New Roman', Times, serif;
+text-align:center;
+font-size:22px;
+margin-bottom:40px;
+}
+
+.section-title{
+margin-top:40px;
+color:#cf6868;
+border-bottom:3px solid rgb(241, 171, 183);
+padding-bottom:10px;
+}
+
+.section-text{
+margin-bottom:20px;
+}
+
+.container{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content: space-around;
+margin-bottom: 20px;
+}
+
+.card{
+
+background:white;
+padding:20px;
+width:260px;
+border-radius:17px;
+box-shadow:0 4px 10px rgba(17, 17, 17, 0.2);
+ display: flex;
+  flex-direction: column;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+.card p {
+font-family:Georgia, 'Times New Roman', Times, serif;
+font-size: 18px;
+color: #333333;
+line-height: 1.5;
+margin-bottom: 15px;
+}
+
+.card{
+transition: transform 0.3s ease;
+}
+.card:hover{
+transform: scale(1.05);
+}
+
+ul{
+color:#006600;
+}
+
+ol{
+color:#660066;
+}
+
+.container {
+  display:flex;
+  gap: 20px;
+  justify-content:space-around;
+  flex-wrap: wrap;
+  align-items: stretch; /* ensures all cards in a row are same height */
+}
+
+
+
+table{
+margin-top:50px;
+width:90%;
+border-collapse:collapse;
+}
+
+tr:hover{
+background-color:#ffd6e7;
+}
+
+th{
+background:#f394b4;
+color:rgb(170, 35, 35);
+padding:10px;
+}
+
+td{
+padding:10px;
+text-align:justify;
+border-bottom:1px solid #e09f9f;
+}
